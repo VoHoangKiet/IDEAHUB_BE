@@ -1,7 +1,7 @@
 import "reflect-metadata";
 import { ValidationPipe } from "@nestjs/common";
 import { NestFactory } from "@nestjs/core";
-import { AppModule } from "./modules/app.module.js";
+import { AppModule } from "./modules/app/app.module.js";
 import helmet from "helmet";
 import { env } from "./common/config/env.js";
 

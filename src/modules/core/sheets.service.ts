@@ -1,6 +1,6 @@
 import { Injectable } from "@nestjs/common";
 import { google } from "googleapis";
-import { env } from "../common/config/env.js";
+import { env } from "../../common/config/env.js";
 
 @Injectable()
 export class SheetsService {

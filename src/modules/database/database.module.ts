@@ -1,5 +1,5 @@
 import { Global, Module } from "@nestjs/common";
-import { DatabaseService } from "../nest/database.service.js";
+import { DatabaseService } from "./database.service.js";
 
 @Global()
 @Module({

@@ -1,8 +1,8 @@
 import crypto from "node:crypto";
 import { Injectable } from "@nestjs/common";
-import { env } from "../common/config/env.js";
-import { DatabaseService } from "./database.service.js";
-import type { NormalizedMessageEvent } from "../types.js";
+import { env } from "../../common/config/env.js";
+import { DatabaseService } from "../database/database.service.js";
+import type { NormalizedMessageEvent } from "../../types.js";
 
 @Injectable()
 export class MessageService {

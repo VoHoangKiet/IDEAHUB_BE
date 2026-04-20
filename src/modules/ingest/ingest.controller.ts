@@ -1,9 +1,9 @@
 import { Body, Controller, Headers, Post, UnauthorizedException } from "@nestjs/common";
 import { IsArray, IsISO8601, IsOptional, IsString, IsUrl, ValidateNested } from "class-validator";
 import { Type } from "class-transformer";
-import { MessageService } from "./message.service.js";
-import { AuditService } from "./audit.service.js";
-import { MetricsService } from "./metrics.service.js";
+import { MessageService } from "../core/message.service.js";
+import { AuditService } from "../core/audit.service.js";
+import { MetricsService } from "../core/metrics.service.js";
 
 class AttachmentDto {
   @IsUrl()

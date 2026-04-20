@@ -1,7 +1,7 @@
 import { CanActivate, ExecutionContext, Injectable, UnauthorizedException } from "@nestjs/common";
 import jwt from "jsonwebtoken";
-import { env } from "../common/config/env.js";
-import type { JwtPayload } from "../types.js";
+import { env } from "../../common/config/env.js";
+import type { JwtPayload } from "../../types.js";
 
 @Injectable()
 export class JwtAuthGuard implements CanActivate {

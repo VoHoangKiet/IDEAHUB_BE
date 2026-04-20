@@ -12,11 +12,11 @@ import {
   UseGuards
 } from "@nestjs/common";
 import { IsBoolean, IsEmail, IsIn, IsOptional, IsString, MinLength } from "class-validator";
-import { DatabaseService } from "./database.service.js";
-import { JwtAuthGuard } from "./jwt-auth.guard.js";
-import { RolesGuard } from "./roles.guard.js";
-import { Roles } from "./roles.decorator.js";
-import { AuditService } from "./audit.service.js";
+import { DatabaseService } from "../database/database.service.js";
+import { JwtAuthGuard } from "../auth/jwt-auth.guard.js";
+import { RolesGuard } from "../auth/roles.guard.js";
+import { Roles } from "../auth/roles.decorator.js";
+import { AuditService } from "../core/audit.service.js";
 
 class UpsertGuildDto {
   @IsString()

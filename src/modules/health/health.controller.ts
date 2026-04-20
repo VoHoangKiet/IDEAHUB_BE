@@ -1,5 +1,5 @@
 import { Controller, Get } from "@nestjs/common";
-import { MetricsService } from "../nest/metrics.service.js";
+import { MetricsService } from "../core/metrics.service.js";
 
 @Controller()
 export class HealthController {

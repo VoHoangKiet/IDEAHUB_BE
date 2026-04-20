@@ -1,6 +1,6 @@
 import { Injectable } from "@nestjs/common";
 import { Pool, type QueryResultRow } from "pg";
-import { env } from "../common/config/env.js";
+import { env } from "../../common/config/env.js";
 
 @Injectable()
 export class DatabaseService {

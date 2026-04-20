@@ -1,8 +1,8 @@
 import { Global, Module } from "@nestjs/common";
-import { AuditService } from "../nest/audit.service.js";
-import { MetricsService } from "../nest/metrics.service.js";
-import { MessageService } from "../nest/message.service.js";
-import { SheetsService } from "../nest/sheets.service.js";
+import { AuditService } from "./audit.service.js";
+import { MetricsService } from "./metrics.service.js";
+import { MessageService } from "./message.service.js";
+import { SheetsService } from "./sheets.service.js";
 
 @Global()
 @Module({

@@ -1,10 +1,10 @@
 import bcrypt from "bcryptjs";
 import { Injectable, UnauthorizedException } from "@nestjs/common";
 import jwt from "jsonwebtoken";
-import { env } from "../common/config/env.js";
-import { DatabaseService } from "./database.service.js";
-import { AuditService } from "./audit.service.js";
-import type { RoleCode } from "../types.js";
+import { env } from "../../common/config/env.js";
+import { DatabaseService } from "../database/database.service.js";
+import { AuditService } from "../core/audit.service.js";
+import type { RoleCode } from "../../types.js";
 
 @Injectable()
 export class AuthService {
